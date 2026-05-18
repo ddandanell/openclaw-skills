@@ -1,9 +1,26 @@
-.env
-.env.local
-.env.production
-.env.development
-node_modules/
+# Ignore any temporary or cache files
+*.pyc
+*.pyo
+__pycache__/
 .DS_Store
-logs/
-tmp/
-*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore any local config or secrets
+.env
+.env.*
+config.local.*
+secrets/
+
+# Ignore build artifacts
+dist/
+build/
+*.egg-info/
+
+# But include all SKILL.md files
+!SKILL.md
+!README.md
+!INDEX.md
